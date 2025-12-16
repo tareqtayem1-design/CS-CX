@@ -1,0 +1,106 @@
+============================================
+  HOW TO INSTALL PYTHON CORRECTLY
+============================================
+
+STEP 1: Download Python
+------------------------
+1. Go to: https://www.python.org/downloads/
+2. Click the BIG YELLOW BUTTON: "Download Python 3.12.x"
+3. Wait for download (about 25 MB)
+
+
+STEP 2: Install Python (IMPORTANT!)
+------------------------------------
+1. Find the downloaded file (usually in Downloads folder)
+   - It's named something like: python-3.12.0-amd64.exe
+
+2. DOUBLE-CLICK the file to run installer
+
+3. ⚠️ MOST IMPORTANT STEP ⚠️
+   At the BOTTOM of the first window, CHECK THIS BOX:
+   
+   [✓] Add python.exe to PATH
+   
+   ← YOU MUST CHECK THIS BOX!
+
+4. Click "Install Now" (at the top)
+
+5. Wait 2-3 minutes
+
+6. Click "Close" when done
+
+
+STEP 3: Restart Computer
+-------------------------
+1. Save all your work
+2. Restart your computer (Start > Power > Restart)
+3. This is required for Windows to recognize Python
+
+
+STEP 4: Test Installation
+--------------------------
+1. Press Windows Key + R
+2. Type: cmd
+3. Press Enter
+4. Type: python --version
+5. Press Enter
+
+You should see: Python 3.12.0 (or similar)
+
+✅ SUCCESS! Python is installed!
+
+
+STEP 5: Run the Calculator
+---------------------------
+1. Go to C:\Projects
+2. Double-click: run_calculator_improved.bat
+3. Wait while it installs packages (first time only)
+4. Calculator opens in browser!
+
+🎉 DONE!
+
+
+============================================
+  TROUBLESHOOTING
+============================================
+
+Problem: "I checked the box but still doesn't work"
+Solution: You must RESTART your computer after installing
+
+Problem: "I can't find the checkbox"
+Solution: Look at the BOTTOM of the installer window on the FIRST screen
+
+Problem: "Installer says Python is already installed"
+Solution: 
+  1. Go to Settings > Apps
+  2. Search for "Python"
+  3. Uninstall all Python versions
+  4. Restart computer
+  5. Install again (checking the PATH box)
+
+Problem: "I'm not admin on this computer"
+Solution: Ask your IT department to install Python
+
+
+============================================
+  NEED HELP?
+============================================
+
+Show this file to your IT Support team.
+They can install Python for you in 5 minutes.
+
+
+============================================
+  AFTER PYTHON IS INSTALLED
+============================================
+
+The calculator will work perfectly!
+
+Just double-click: run_calculator_improved.bat
+
+The first time takes 1-2 minutes to install packages.
+After that, it opens instantly!
+
+🌸 Floward Refund Calculator Team
+
+
